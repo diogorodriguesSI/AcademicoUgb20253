@@ -7,7 +7,6 @@
         public long Matricula { get; set; }
         public string Email { get; set; }
         public string Telefone { get; set; }
-        public int idade { get; set; }
         public string Cep { get; set; }
     }
 }
